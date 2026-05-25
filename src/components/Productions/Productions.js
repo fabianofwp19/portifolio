@@ -4,7 +4,7 @@ import ProjectCard from "./ProductionsCards";
 import Particle from "../Particle";
 import Space_run from "../../Assets/Productions/sol.gif";
 import Burger from "../../Assets/Productions/burger.png";
-import Rolamento_fann from "../../Assets/Productions/duas.png";
+import maxresdefault from "../../Assets/Productions/maxresdefault.webp";
 import Lixuria from "../../Assets/Productions/lix.png";
 import Montserrat from "../../Assets/Productions/montserrat.png"
 
