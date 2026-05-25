@@ -54,10 +54,10 @@ function Productions() {
           </Col>
           <Col md={6} className="project-card">
             <ProjectCard
-              imgPath={Rolamento_fann}
+              imgPath={maxresdefault}
               isBlog={false}
-              title="Duas Rodas Video Promo"
-              ghLink="https://www.youtube.com/shorts/f5wAA32DKus"
+              title="Uma Análise de Akira (1988)"
+              ghLink="https://youtu.be/Ia32L6BHNP0?si=VB4C0Me7b6FH6t3J"
               // demoLink="#"
             />
           </Col>
