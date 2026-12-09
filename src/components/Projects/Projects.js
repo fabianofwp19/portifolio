@@ -4,7 +4,7 @@ import ProjectCard from "./ProjectCards";
 import Particle from "../Particle";
 import hand_detection from "../../Assets/Projects/lorenz.png";
 import telegram_button from "../../Assets/Projects/tele_bot.png";
-import flags_main from "../../Assets/Projects/triade_telas.png";
+import flags_main from "../../Assets/Projects/site bcrp (1).jpg";
 import solar_simulation from "../../Assets/Projects/solar_system.png";
 
 function Projects() {
