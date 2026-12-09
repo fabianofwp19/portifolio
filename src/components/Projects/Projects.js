@@ -24,10 +24,10 @@ function Projects() {
             <ProjectCard
               imgPath={flags_main}
               isBlog={false}
-              title="Responsive Website Company"
-              description="A fully responsive institutional website with integrated automations for WhatsApp communication and seamless self-service support."
+              title="Responsive Institutional Website"
+              description="A responsive institutional portal for USP Ribeirão Preto's Central Library (BCRP), featuring custom layouts and streamlined access to academic services."
               ghLink="https://github.com/fabianofwp19/Triade-Consig"
-              demoLink="https://triadeconsig.com.br/"
+              demoLink="https://sites.usp.br/bcrp/"
             />
           </Col>
           
